@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finding Opponent - ChessHub</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/year1.css" />
+</head>
+<body class="year1-matchmaking-page">
+<div class="year1-drawer-shell">
+<input class="year1-drawer-toggle" type="checkbox" id="guest-drawer-matchmaking" />
+<nav class="navbar">
+  <label class="year1-drawer-trigger" for="guest-drawer-matchmaking" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+  <a href="index.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+  <div class="navbar-links"></div>
+  <div class="navbar-user">
+    <span class="user-name">Guest</span>
+    <a class="btn btn-primary btn-sm" href="login.html">Log In / Sign Up</a>
+  </div>
+</nav>
+<label class="year1-overlay" for="guest-drawer-matchmaking"></label>
+<aside class="year1-drawer">
+  <div class="year1-drawer-head">
+    <div>
+      <a href="index.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+      <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+    </div>
+    <label class="year1-drawer-close" for="guest-drawer-matchmaking">&#10005;</label>
+  </div>
+  <div class="year1-drawer-account">
+    <div class="year1-drawer-account-avatar">?</div>
+    <div class="year1-drawer-account-copy"><strong>Guest</strong></div>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="index.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+    <a class="year1-drawer-link active" href="play-options-guest.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="about.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+    <a class="year1-drawer-link" href="contact.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+  </div>
+  <div class="year1-drawer-footer">
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#128274;</span><span>Log In / Sign Up</span></a>
+  </div>
+</aside>
+
+<main class="home-main" style="max-width:500px">
+  <div class="hero">
+    <div class="hero-icon" id="matchIcon">&#128270;</div>
+    <h1 class="hero-title" id="matchTitle">Finding Opponent...</h1>
+    <p class="hero-subtitle" id="matchSubtitle">Looking for another guest around your selected level</p>
+    <p class="muted-text">Time control selected on previous step</p>
+    <div class="matchmaking-spinner" id="spinner"></div>
+    <p class="muted-text" id="matchTimer">Searching for 0s</p>
+    <a class="btn btn-ghost" href="play-options-guest.html" style="margin-top:16px">Cancel</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner year1-footer-inner">
+    <p>&copy; 2026 ChessHub. All rights reserved.</p>
+    <a href="about.html" class="footer-link">About Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="contact.html" class="footer-link">Contact Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="privacy.html" class="footer-link">Privacy Policy</a>
+    <span style="color:var(--border);">|</span>
+    <a href="terms.html" class="footer-link">Terms of Service</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>

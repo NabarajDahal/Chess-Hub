@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChessHub - Play, Analyze, Improve</title>
+  <meta name="description" content="A frontend-only presentation of ChessHub for Year 1." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/year1.css" />
+</head>
+<body class="year1-landing-page">
+<div class="year1-drawer-shell">
+<input class="year1-drawer-toggle" type="checkbox" id="guest-drawer-index">
+<nav class="navbar">
+  <label class="year1-drawer-trigger" for="guest-drawer-index" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+  <a href="index.html" class="navbar-brand">
+    <span class="logo-text">Chess<span class="logo-hub">Hub</span></span>
+  </a>
+  <div class="navbar-links"></div>
+  <div class="navbar-user">
+    <span class="user-name">Guest</span>
+    <a class="btn btn-primary btn-sm" href="login.html">Log In / Sign Up</a>
+  </div>
+</nav>
+<label class="year1-overlay" for="guest-drawer-index"></label>
+<aside class="year1-drawer">
+  <div class="year1-drawer-head">
+    <div>
+      <a href="index.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+      <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+    </div>
+    <label class="year1-drawer-close" for="guest-drawer-index">&#10005;</label>
+  </div>
+  <div class="year1-drawer-account">
+    <div class="year1-drawer-account-avatar">?</div>
+    <div class="year1-drawer-account-copy"><strong>Guest</strong></div>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link active" href="index.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+    <a class="year1-drawer-link" href="play-options-guest.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="about.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+    <a class="year1-drawer-link" href="contact.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+  </div>
+  <div class="year1-drawer-footer">
+    <a class="year1-drawer-link" href="login.html"><span class="year1-drawer-icon">&#128274;</span><span>Log In / Sign Up</span></a>
+  </div>
+</aside>
+
+<section class="landing-hero">
+  <div class="landing-hero-inner">
+    <div class="landing-hero-text">
+      <p class="hero-eyebrow">&#9823; Welcome to <span class="hero-eyebrow-wordmark"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></span></p>
+      <h1 class="landing-title">Play Chess.<br><span class="landing-accent">Get Better.</span></h1>
+      <p class="landing-subtitle">Challenge engines, solve puzzles, analyze your games, and compete from your browser.</p>
+      <div class="landing-hero-actions">
+      <a href="play-guest.html" class="btn btn-primary btn-lg btn-glow"><img src="images/chess-engine-logo.png" alt="" class="hero-btn-icon"> Play vs Engine</a>
+        <a href="play-options-guest.html" class="btn btn-ghost btn-lg">&#128101; Play with Others</a>
+      </div>
+    </div>
+    <div class="landing-hero-board">
+      <div class="replay-container replay-showcase">
+        <div class="replay-game-title">
+          <div class="replay-title-main">The Opera Game</div>
+          <div class="replay-event-meta">Paris, 1858</div>
+        </div>
+        <div class="board-glow-wrap replay-mini-board replay-stage">
+          <div class="mini-board year1-opera-board">
+  <!-- Black pieces -->
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bR.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bN.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bB.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bQ.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bK.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bB.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bN.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bR.svg" class="mini-piece"></div>
+
+  <!-- Black pawns -->
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/bP.svg" class="mini-piece"></div>
+
+  <!-- Empty rows -->
+  <div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div>
+  <div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div>
+  <div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div>
+  <div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div><div class="mini-sq dark"></div><div class="mini-sq light"></div>
+
+  <!-- White pawns -->
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wP.svg" class="mini-piece"></div>
+
+  <!-- White pieces -->
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wR.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wN.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wB.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wQ.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wK.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wB.svg" class="mini-piece"></div>
+  <div class="mini-sq dark"><img src="assets/pieces/cburnett/wN.svg" class="mini-piece"></div>
+  <div class="mini-sq light"><img src="assets/pieces/cburnett/wR.svg" class="mini-piece"></div>
+</div>
+          </div>
+          <div class="floating-piece fp-1">&#9816;</div>
+          <div class="floating-piece fp-2">&#9814;</div>
+          <div class="floating-piece fp-3">&#9813;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="landing-section">
+  <div class="landing-section-inner">
+    <div class="section-header">
+      <h2 class="section-title">&#9823; Play</h2>
+      <p class="section-desc">Jump straight into a game and pick your mode.</p>
+    </div>
+    <div class="card-row">
+      <a href="play-guest.html" class="play-card">
+        <div class="play-card-icon">
+          <img src="images/chess-engine-logo.png" alt="Chess Engine" class="play-card-icon-image">
+        </div>
+        <div class="play-card-body"><h3>Play vs Engine</h3><p>Face Stockfish or personality-driven custom bots.</p></div>
+        <span class="play-card-arrow">&rarr;</span>
+      </a>
+      <a href="play-options-guest.html" class="play-card">
+        <div class="play-card-icon">&#128101;</div>
+        <div class="play-card-body"><h3>Play with Others</h3><p>Online matchmaking, local pass-and-play, or challenge a friend.</p></div>
+        <span class="play-card-arrow">&rarr;</span>
+      </a>
+      <a href="login.html" class="play-card">
+        <div class="play-card-icon">&#9822;</div>
+        <div class="play-card-body"><h3>Chess Variants</h3><p>Chess960, King of the Hill, 3-Check, and Antichess.</p></div>
+        <span class="play-card-arrow">&rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="landing-section landing-section-alt">
+  <div class="landing-section-inner">
+    <div class="section-header">
+      <h2 class="section-title">&#128200; Improve</h2>
+      <p class="section-desc">Sharpen your skills with puzzles and analysis.</p>
+    </div>
+    <div class="card-row two-col">
+      <a href="login.html" class="improve-card">
+        <div class="improve-card-icon">&#127919;</div>
+        <h3>Puzzle Trainer</h3>
+        <p>Tactical puzzles across four difficulty tiers with hints and solutions.</p>
+        <span class="feature-cta">Start training &rarr;</span>
+      </a>
+      <a href="login.html" class="improve-card">
+        <div class="improve-card-icon">&#128202;</div>
+        <h3>Analysis Board</h3>
+        <p>Analyze positions, load PGN, navigate moves, and inspect evaluations in the frontend concept.</p>
+        <span class="feature-cta">Open analysis &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner year1-footer-inner">
+    <p>&copy; 2026 ChessHub. All rights reserved.</p>
+    <a href="about.html" class="footer-link">About Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="contact.html" class="footer-link">Contact Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="privacy.html" class="footer-link">Privacy Policy</a>
+    <span style="color:var(--border);">|</span>
+    <a href="terms.html" class="footer-link">Terms of Service</a>
+  </div>
+</footer>
+</div>
+</body>
+</html>

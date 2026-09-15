@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Board - ChessHub</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/play.css" />
+  <link rel="stylesheet" href="css/year1.css" />
+</head>
+<body class="year1-local-board-page">
+<input class="year1-engine-toggle" type="checkbox" id="year1LocalFlipBoardPage" />
+<div class="year1-drawer-shell">
+<input class="year1-drawer-toggle" type="checkbox" id="member-drawer-local">
+<nav class="navbar">
+  <label class="year1-drawer-trigger" for="member-drawer-local" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+  <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+  <div class="navbar-links"></div>
+  <div class="navbar-user">
+    <span class="user-name">your_username</span>
+    <a class="btn btn-ghost btn-sm" href="index.html">Log Out</a>
+  </div>
+</nav>
+<label class="year1-overlay" for="member-drawer-local"></label>
+<aside class="year1-drawer">
+  <div class="year1-drawer-head">
+    <div>
+      <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+      <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+    </div>
+    <label class="year1-drawer-close" for="member-drawer-local">&#10005;</label>
+  </div>
+  <div class="year1-drawer-account">
+    <div class="year1-drawer-account-avatar">&#128100;</div>
+    <div class="year1-drawer-account-copy"><strong>your_username</strong><span>Member</span></div>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="home.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+    <a class="year1-drawer-link active" href="play-options.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+    <a class="year1-drawer-link" href="puzzles.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+    <a class="year1-drawer-link" href="analysis.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+    <a class="year1-drawer-link" href="variants.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+    <a class="year1-drawer-link" href="tournaments.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="about-member.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+    <a class="year1-drawer-link" href="contact-member.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+    <a class="year1-drawer-link" href="settings.html"><span class="year1-drawer-icon">&#9881;</span><span>Settings</span></a>
+  </div>
+  <div class="year1-drawer-footer">
+    <div class="year1-search-shell">
+      <div class="year1-search-label">Search Players</div>
+      <div class="year1-search-row">
+        <input type="text" class="year1-search-input" placeholder="Search username">
+        <button type="button" class="year1-search-btn">Go</button>
+      </div>
+    </div>
+    <a class="year1-drawer-link" href="profile.html"><span class="year1-drawer-icon">&#128100;</span><span>Profile</span></a>
+    <a class="year1-drawer-link" href="index.html"><span class="year1-drawer-icon">&#10162;</span><span>Log Out</span></a>
+  </div>
+</aside>
+
+<div class="game-layout">
+  <aside class="side-panel" id="settingsPanel">
+    <div class="panel-box">
+      <label class="panel-label">Board</label>
+      <label class="btn btn-ghost btn-full year1-inline-check-btn" for="year1LocalFlipBoardPage">&#128257; Flip Board</label>
+      <div class="premove-toggle" style="margin-top:8px">
+        <label for="year1LocalFocusMode">Focus Mode</label>
+        <div class="toggle-switch-wrap">
+          <input type="checkbox" id="year1LocalFocusMode" class="toggle-checkbox">
+          <label for="year1LocalFocusMode" class="toggle-label"></label>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <div class="board-area">
+    <div class="clock clock-top"><span class="clock-name">Black</span><div class="captured-row clock-captures"></div><span class="clock-time">3:02</span></div>
+    <div class="board-wrapper">
+      <div class="year1-static-engine-board year1-static-local-board year1-static-local-board-white">
+        <div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bR.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bN.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bB.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bQ.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bK.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bB.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bN.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bR.svg" alt=""></div>
+        <div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div>
+        <div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div>
+        <div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div>
+        <div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div>
+        <div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div>
+        <div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div>
+        <div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wR.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wN.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wB.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wQ.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wK.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wB.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wN.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wR.svg" alt=""></div>
+      </div>
+      <div class="year1-static-engine-board year1-static-local-board year1-static-local-board-black">
+        <div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wR.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wN.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wB.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wK.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wQ.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wB.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wN.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wR.svg" alt=""></div>
+        <div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/wP.svg" alt=""></div>
+        <div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div>
+        <div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div>
+        <div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div>
+        <div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div><div class="year1-static-square dark"></div><div class="year1-static-square light"></div>
+        <div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bP.svg" alt=""></div>
+        <div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bR.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bN.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bB.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bK.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bQ.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bB.svg" alt=""></div><div class="year1-static-square dark"><img class="piece" src="assets/pieces/cburnett/bN.svg" alt=""></div><div class="year1-static-square light"><img class="piece" src="assets/pieces/cburnett/bR.svg" alt=""></div>
+      </div>
+    </div>
+    <div class="clock clock-bottom"><span class="clock-name">White</span><div class="captured-row clock-captures"></div><span class="clock-time">3:02</span></div>
+  </div>
+  <aside class="side-panel right-panel">
+    <div class="panel-box move-list-box">
+      <label class="panel-label">Moves</label>
+      <div class="move-list"></div>
+      <div class="board-nav" style="margin-top:10px;">
+        <button class="icon-btn" type="button" title="First move">&#9198;</button>
+        <button class="icon-btn" type="button" title="Previous move">&#9194;</button>
+        <button class="icon-btn" type="button" title="Play / Pause">&#9205;</button>
+        <button class="icon-btn" type="button" title="Next move">&#9193;</button>
+        <button class="icon-btn" type="button" title="Latest move">&#9197;</button>
+      </div>
+    </div>
+    <div class="panel-box action-box">
+      <button class="btn btn-ghost btn-full" type="button">&#129309; Offer Draw</button>
+      <button class="btn btn-danger btn-full" type="button">&#127987; Resign</button>
+    </div>
+  </aside>
+</div>
+</div>
+</body>
+</html>
+

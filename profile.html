@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile - ChessHub</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/year1.css" />
+</head>
+<body class="year1-profile-page">
+<input class="year1-profile-tab" type="radio" name="profile-tab" id="profileTabOverview" checked>
+<input class="year1-profile-tab" type="radio" name="profile-tab" id="profileTabGames">
+<input class="year1-profile-tab" type="radio" name="profile-tab" id="profileTabStats">
+<input class="year1-profile-tab" type="radio" name="profile-tab" id="profileTabFriends">
+<input class="year1-profile-tab" type="radio" name="profile-friends-tab" id="profileFriendsTabFriends" checked>
+<input class="year1-profile-tab" type="radio" name="profile-friends-tab" id="profileFriendsTabReceived">
+<input class="year1-profile-tab" type="radio" name="profile-friends-tab" id="profileFriendsTabSent">
+
+<div class="year1-drawer-shell">
+  <input class="year1-drawer-toggle" type="checkbox" id="member-drawer-profile">
+  <nav class="navbar">
+    <label class="year1-drawer-trigger" for="member-drawer-profile" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+    <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+    <div class="navbar-links"></div>
+    <div class="navbar-user">
+      <span class="user-name">your_username</span>
+      <a class="btn btn-ghost btn-sm" href="index.html">Log Out</a>
+    </div>
+  </nav>
+  <label class="year1-overlay" for="member-drawer-profile"></label>
+  <aside class="year1-drawer">
+    <div class="year1-drawer-head">
+      <div>
+        <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+        <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+      </div>
+      <label class="year1-drawer-close" for="member-drawer-profile">&#10005;</label>
+    </div>
+    <div class="year1-drawer-account">
+      <div class="year1-drawer-account-avatar">&#128100;</div>
+      <div class="year1-drawer-account-copy"><strong>your_username</strong><span>Member</span></div>
+    </div>
+    <div class="year1-drawer-section year1-drawer-group">
+      <a class="year1-drawer-link" href="home.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+      <a class="year1-drawer-link" href="play-options.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+      <a class="year1-drawer-link" href="puzzles.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+      <a class="year1-drawer-link" href="analysis.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+      <a class="year1-drawer-link" href="variants.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+    </div>
+    <div class="year1-drawer-section year1-drawer-group">
+      <a class="year1-drawer-link" href="#year1MessagesQuick"><span class="year1-drawer-icon">&#9993;</span><span>Messages</span></a>
+      <a class="year1-drawer-link" href="#year1NotificationsQuick"><span class="year1-drawer-icon">&#128276;</span><span>Notifications</span></a>
+      <a class="year1-drawer-link" href="tournaments.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+    </div>
+    <div class="year1-drawer-section year1-drawer-group">
+      <a class="year1-drawer-link" href="about-member.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+      <a class="year1-drawer-link" href="contact-member.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+      <a class="year1-drawer-link" href="settings.html"><span class="year1-drawer-icon">&#9881;</span><span>Settings</span></a>
+    </div>
+    <div class="year1-drawer-footer">
+      <div class="year1-search-shell">
+        <div class="year1-search-label">Search Players</div>
+        <div class="year1-search-row">
+          <input type="text" class="year1-search-input" placeholder="Search username">
+          <button type="button" class="year1-search-btn">Go</button>
+        </div>
+      </div>
+      <a class="year1-drawer-link active" href="profile.html"><span class="year1-drawer-icon">&#128100;</span><span>Profile</span></a>
+      <a class="year1-drawer-link" href="index.html"><span class="year1-drawer-icon">&#10162;</span><span>Log Out</span></a>
+    </div>
+  </aside>
+
+  <main class="year1-profile-wrap">
+    <section class="panel panel-pad year1-profile-header-card">
+      <div class="profile-head">
+        <div class="avatar year1-profile-avatar-wrap">
+          <img src="assets/pieces/cburnett/wP.svg" alt="">
+          <button class="year1-profile-avatar-edit" type="button" aria-label="Profile photo options">&#9998;</button>
+        </div>
+        <div>
+          <div class="username-line">
+            <h1 class="page-title" style="margin:0;font-size:2.4rem;">your_username</h1>
+            <img src="assets/flags/np.png" alt="Nepal" style="width:28px;height:20px;border-radius:4px;">
+          </div>
+          <p class="profile-name">Your Name</p>
+          <div class="meta-row">
+            <span class="meta-pill">Joined Nov 1, 2024</span>
+            <span class="meta-pill">0 Friends</span>
+            <span class="meta-pill">34 Views</span>
+            <span class="meta-pill">Online now</span>
+          </div>
+        </div>
+        <a class="mock-button cta" href="settings.html">Edit Profile</a>
+      </div>
+    </section>
+
+    <section class="panel year1-profile-tabbar">
+      <label class="year1-profile-tabbtn" for="profileTabOverview">Overview</label>
+      <label class="year1-profile-tabbtn" for="profileTabGames">Games</label>
+      <label class="year1-profile-tabbtn" for="profileTabStats">Stats</label>
+      <label class="year1-profile-tabbtn" for="profileTabFriends">Friends</label>
+    </section>
+
+    <section class="year1-profile-pane year1-profile-pane-overview">
+      <section class="rating-grid">
+        <article class="panel rating-card">
+          <h4>Bullet</h4>
+          <div class="rating-value">906</div>
+          <svg class="sparkline" viewBox="0 0 220 74" aria-hidden="true"><polyline fill="none" stroke="#7fe3ff" stroke-width="4" points="0,54 60,52 120,50 180,48 220,46"/><polyline fill="rgba(127,227,255,.12)" stroke="none" points="0,74 0,54 60,52 120,50 180,48 220,46 220,74"/></svg>
+        </article>
+        <article class="panel rating-card">
+          <h4>Blitz</h4>
+          <div class="rating-value">472</div>
+          <svg class="sparkline" viewBox="0 0 220 74" aria-hidden="true"><polyline fill="none" stroke="#7fe3ff" stroke-width="4" points="0,22 60,24 120,28 180,42 220,58"/><polyline fill="rgba(127,227,255,.12)" stroke="none" points="0,74 0,22 60,24 120,28 180,42 220,58 220,74"/></svg>
+        </article>
+        <article class="panel rating-card">
+          <h4>Rapid</h4>
+          <div class="rating-value">1012</div>
+          <svg class="sparkline" viewBox="0 0 220 74" aria-hidden="true"><polyline fill="none" stroke="#7fe3ff" stroke-width="4" points="0,30 60,33 120,37 180,40 220,43"/><polyline fill="rgba(127,227,255,.12)" stroke="none" points="0,74 0,30 60,33 120,37 180,40 220,43 220,74"/></svg>
+        </article>
+        <article class="panel rating-card">
+          <h4>Classical</h4>
+          <div class="rating-value">1248</div>
+          <svg class="sparkline" viewBox="0 0 220 74" aria-hidden="true"><polyline fill="none" stroke="#7fe3ff" stroke-width="4" points="0,56 60,56 120,56 180,40 220,40"/><polyline fill="rgba(127,227,255,.12)" stroke="none" points="0,74 0,56 60,56 120,56 180,40 220,40 220,74"/></svg>
+        </article>
+      </section>
+    </section>
+
+    <section class="year1-profile-pane year1-profile-pane-games">
+      <section class="panel panel-pad">
+        <h3>Game History</h3>
+        <div class="games-list">
+          <div class="game-row"><div><strong>vs grandmasterjohn</strong><div class="muted">Rapid • Lost by resignation</div></div><div class="meta-pill">0-1</div></div>
+          <div class="game-row"><div><strong>vs grandmasterjohn</strong><div class="muted">Blitz • Won on time</div></div><div class="meta-pill">1-0</div></div>
+          <div class="game-row"><div><strong>vs grandmasterjohn</strong><div class="muted">Bullet • Lost by resignation</div></div><div class="meta-pill">0-1</div></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="year1-profile-pane year1-profile-pane-stats">
+      <section class="panel panel-pad">
+        <h3>Stats</h3>
+        <div class="settings-grid">
+          <div class="panel settings-card">
+            <h3>Games Played</h3>
+            <p class="lead">3</p>
+          </div>
+          <div class="panel settings-card">
+            <h3>Win Rate</h3>
+            <p class="lead">33%</p>
+          </div>
+          <div class="panel settings-card">
+            <h3>Best Time Control</h3>
+            <p class="lead">Blitz</p>
+          </div>
+          <div class="panel settings-card">
+            <h3>Current Streak</h3>
+            <p class="lead">1 loss</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="year1-profile-pane year1-profile-pane-friends">
+      <section class="panel panel-pad">
+        <h3>Friends</h3>
+        <div class="tab-switcher" style="margin:0 0 20px;justify-content:flex-start;">
+          <label class="tab-btn year1-friends-subtab-btn" for="profileFriendsTabFriends">Friends (0)</label>
+          <label class="tab-btn year1-friends-subtab-btn" for="profileFriendsTabReceived">Received (0)</label>
+          <label class="tab-btn year1-friends-subtab-btn" for="profileFriendsTabSent">Sent (0)</label>
+        </div>
+        <div class="panel-box year1-friends-subpane year1-friends-subpane-friends" style="padding:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+            <strong>Friends</strong>
+            <span class="muted-text">0</span>
+          </div>
+          <div class="profile-empty message-empty-shell" style="padding:18px 0;">
+            <strong>No friends yet.</strong>
+          </div>
+        </div>
+        <div class="panel-box year1-friends-subpane year1-friends-subpane-received" style="padding:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+            <strong>Received Requests</strong>
+            <span class="muted-text">0</span>
+          </div>
+          <div class="profile-empty message-empty-shell" style="padding:18px 0;">
+            <strong>No received requests.</strong>
+          </div>
+        </div>
+        <div class="panel-box year1-friends-subpane year1-friends-subpane-sent" style="padding:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+            <strong>Sent Requests</strong>
+            <span class="muted-text">0</span>
+          </div>
+          <div class="profile-empty message-empty-shell" style="padding:18px 0;">
+            <strong>No sent requests.</strong>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+<div id="year1MessagesQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Messages</h3>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell">
+        <strong>You will receive messages here.</strong>
+        <div class="muted-text" style="margin-top:8px;">No conversations yet.</div>
+        <button class="btn btn-primary btn-sm" type="button" style="margin-top:12px;">Start Conversation</button>
+      </div>
+    </div>
+  </div>
+</div><div id="year1NotificationsQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal notification-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Notifications</h3>
+      <button class="btn btn-ghost btn-sm" type="button">Mark all read</button>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell" style="align-items:flex-start;text-align:left;">
+        <strong>You're all caught up!</strong>
+        <div class="muted-text" style="margin-top:8px;">Notifications about friends, games, and social activity appear here.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>
+

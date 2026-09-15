@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Variants - Cheshub</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/variants.css">
+  <link rel="stylesheet" href="css/year1.css">
+</head>
+<body class="year1-variants-hub-page">
+<div class="year1-drawer-shell">
+<input class="year1-drawer-toggle" type="checkbox" id="member-drawer-variants">
+<nav class="navbar">
+  <label class="year1-drawer-trigger" for="member-drawer-variants" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+  <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+  <div class="navbar-links"></div>
+  <div class="navbar-user">
+    <span class="user-name">your_username</span>
+    <a class="btn btn-ghost btn-sm" href="index.html">Log Out</a>
+  </div>
+</nav>
+<label class="year1-overlay" for="member-drawer-variants"></label>
+<aside class="year1-drawer">
+  <div class="year1-drawer-head">
+    <div>
+      <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+      <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+    </div>
+    <label class="year1-drawer-close" for="member-drawer-variants">&#10005;</label>
+  </div>
+  <div class="year1-drawer-account">
+    <div class="year1-drawer-account-avatar">&#128100;</div>
+    <div class="year1-drawer-account-copy"><strong>your_username</strong><span>Member</span></div>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="home.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+    <a class="year1-drawer-link" href="play-options.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+    <a class="year1-drawer-link" href="puzzles.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+    <a class="year1-drawer-link" href="analysis.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+    <a class="year1-drawer-link active" href="variants.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="#year1MessagesQuick"><span class="year1-drawer-icon">&#9993;</span><span>Messages</span></a>
+    <a class="year1-drawer-link" href="#year1NotificationsQuick"><span class="year1-drawer-icon">&#128276;</span><span>Notifications</span></a>
+    <a class="year1-drawer-link" href="tournaments.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="about-member.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+    <a class="year1-drawer-link" href="contact-member.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+    <a class="year1-drawer-link" href="settings.html"><span class="year1-drawer-icon">&#9881;</span><span>Settings</span></a>
+  </div>
+  <div class="year1-drawer-footer">
+    <div class="year1-search-shell">
+      <div class="year1-search-label">Search Players</div>
+      <div class="year1-search-row">
+        <input type="text" class="year1-search-input" placeholder="Search username">
+        <button type="button" class="year1-search-btn">Go</button>
+      </div>
+    </div>
+    <a class="year1-drawer-link" href="profile.html"><span class="year1-drawer-icon">&#128100;</span><span>Profile</span></a>
+    <a class="year1-drawer-link" href="index.html"><span class="year1-drawer-icon">&#10162;</span><span>Log Out</span></a>
+  </div>
+</aside>
+
+<main class="home-main">
+  <div class="hero">
+    <div class="hero-icon">&#9822;</div>
+    <h1 class="hero-title">Chess Variants</h1>
+    <p class="hero-subtitle">Pick a variant, then choose how you want to play.</p>
+  </div>
+  <div class="feature-grid variants-grid">
+    <div class="variant-card feature-card">
+      <div class="feature-icon">&#127922;</div>
+      <h2 class="feature-title">Chess960 (Fischer Random)</h2>
+      <p class="feature-desc">Back rank pieces are randomized, creating fresh positions from move one.</p>
+      <div class="variant-buttons"><a href="variant-engine-chess960.html" class="btn btn-primary btn-sm"><img src="images/chess-engine-logo.png" alt="" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px;">Play vs Engine</a><a href="variant-others-chess960.html" class="btn btn-ghost btn-sm">&#128101; Play with Others</a></div>
+    </div>
+    <div class="variant-card feature-card">
+      <div class="feature-icon"><img src="images/settings-icons/kingofthehill.svg" alt="" style="width:34px;height:34px;display:block;"></div>
+      <h2 class="feature-title">King of the Hill</h2>
+      <p class="feature-desc">Win by moving your king to the center squares or by checkmating first.</p>
+      <div class="variant-buttons"><a href="variant-engine-kingofthehill.html" class="btn btn-primary btn-sm"><img src="images/chess-engine-logo.png" alt="" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px;">Play vs Engine</a><a href="variant-others-kingofthehill.html" class="btn btn-ghost btn-sm">&#128101; Play with Others</a></div>
+    </div>
+    <div class="variant-card feature-card">
+      <div class="feature-icon"><img src="images/settings-icons/threecheck.svg" alt="" style="width:34px;height:34px;display:block;"></div>
+      <h2 class="feature-title">3-Check</h2>
+      <p class="feature-desc">Deliver three checks to win, while still respecting normal checkmate rules.</p>
+      <div class="variant-buttons"><a href="variant-engine-3check.html" class="btn btn-primary btn-sm"><img src="images/chess-engine-logo.png" alt="" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px;">Play vs Engine</a><a href="variant-others-3check.html" class="btn btn-ghost btn-sm">&#128101; Play with Others</a></div>
+    </div>
+    <div class="variant-card feature-card">
+      <div class="feature-icon">&#9876;</div>
+      <h2 class="feature-title">Antichess</h2>
+      <p class="feature-desc">Captures are forced and the goal is to get rid of all of your pieces first.</p>
+      <div class="variant-buttons"><a href="variant-engine-antichess.html" class="btn btn-primary btn-sm"><img src="images/chess-engine-logo.png" alt="" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px;">Play vs Engine</a><a href="variant-others-antichess.html" class="btn btn-ghost btn-sm">&#128101; Play with Others</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner year1-footer-inner">
+    <p>&copy; 2026 Cheshub. All rights reserved.</p>
+    <a href="about-member.html" class="footer-link">About Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="contact-member.html" class="footer-link">Contact Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="privacy-member.html" class="footer-link">Privacy Policy</a>
+    <span style="color:var(--border);">|</span>
+    <a href="terms-member.html" class="footer-link">Terms of Service</a>
+  </div>
+<div id="year1MessagesQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Messages</h3>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell">
+        <strong>You will receive messages here.</strong>
+        <div class="muted-text" style="margin-top:8px;">No conversations yet.</div>
+        <button class="btn btn-primary btn-sm" type="button" style="margin-top:12px;">Start Conversation</button>
+      </div>
+    </div>
+  </div>
+</div><div id="year1NotificationsQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal notification-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Notifications</h3>
+      <button class="btn btn-ghost btn-sm" type="button">Mark all read</button>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell" style="align-items:flex-start;text-align:left;">
+        <strong>You're all caught up!</strong>
+        <div class="muted-text" style="margin-top:8px;">Notifications about friends, games, and social activity appear here.</div>
+      </div>
+    </div>
+  </div>
+</div></footer>
+</div>
+</body>
+</html>
+
+

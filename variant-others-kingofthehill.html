@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play King of the Hill - ChessHub</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/play-options.css" />
+  <link rel="stylesheet" href="css/year1.css" />
+</head>
+<body class="year1-play-others-member-page year1-variant-others-page year1-kingofthehill-page">
+<div class="year1-drawer-shell">
+<input class="year1-drawer-toggle" type="checkbox" id="member-drawer-play-options" />
+<nav class="navbar">
+  <label class="year1-drawer-trigger" for="member-drawer-play-options" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+  <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+  <div class="navbar-links"></div>
+  <div class="navbar-user">
+    <span class="user-name">your_username</span>
+    <a class="btn btn-ghost btn-sm" href="index.html">Log Out</a>
+  </div>
+</nav>
+<label class="year1-overlay" for="member-drawer-play-options"></label>
+<aside class="year1-drawer">
+  <div class="year1-drawer-head">
+    <div>
+      <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+      <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+    </div>
+    <label class="year1-drawer-close" for="member-drawer-play-options">&#10005;</label>
+  </div>
+  <div class="year1-drawer-account">
+    <div class="year1-drawer-account-avatar">&#128100;</div>
+    <div class="year1-drawer-account-copy"><strong>your_username</strong><span>Member</span></div>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="home.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+    <a class="year1-drawer-link active" href="play-options.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+    <a class="year1-drawer-link" href="puzzles.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+    <a class="year1-drawer-link" href="analysis.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+    <a class="year1-drawer-link" href="variants.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="#year1MessagesQuick"><span class="year1-drawer-icon">&#9993;</span><span>Messages</span></a>
+    <a class="year1-drawer-link" href="#year1NotificationsQuick"><span class="year1-drawer-icon">&#128276;</span><span>Notifications</span></a>
+    <a class="year1-drawer-link" href="tournaments.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="about-member.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+    <a class="year1-drawer-link" href="contact-member.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+    <a class="year1-drawer-link" href="settings.html"><span class="year1-drawer-icon">&#9881;</span><span>Settings</span></a>
+  </div>
+  <div class="year1-drawer-footer">
+    <div class="year1-search-shell">
+      <div class="year1-search-label">Search Players</div>
+      <div class="year1-search-row">
+        <input type="text" class="year1-search-input" placeholder="Search username">
+        <button type="button" class="year1-search-btn">Go</button>
+      </div>
+    </div>
+    <a class="year1-drawer-link" href="profile.html"><span class="year1-drawer-icon">&#128100;</span><span>Profile</span></a>
+    <a class="year1-drawer-link" href="index.html"><span class="year1-drawer-icon">&#10162;</span><span>Log Out</span></a>
+  </div>
+</aside>
+
+<main class="home-main">
+  <div class="year1-play-others-flow year1-play-others-member-flow">
+    <div class="hero">
+      <div class="hero-icon" id="pageIcon">&#9817;</div>
+      <h1 class="hero-title" id="pageTitle">Play King of the Hill</h1>
+      <p class="hero-subtitle" id="pageSubtitle">Pick your opponent for King of the Hill and start playing.</p>
+    </div>
+
+    <div class="options-step">
+      <div class="step-header">
+        <span class="step-icon">&#9876;</span>
+        <h2 class="step-title">Who do you want to play?</h2>
+      </div>
+      <div class="feature-grid year1-member-opponent-grid">
+        <label class="feature-card year1-flow-card year1-member-opponent-card">
+          <input class="year1-inline-choice" type="radio" name="year1MemberOpponent" id="year1MemberOpponentOnline" />
+          <div class="feature-icon">&#127760;</div>
+          <h2 class="feature-title">Online Player</h2>
+          <p class="feature-desc">Queue into standard rated-style pairing flow without choosing a beginner level.</p>
+        </label>
+        <label class="feature-card year1-flow-card year1-member-opponent-card">
+          <input class="year1-inline-choice" type="radio" name="year1MemberOpponent" id="year1MemberOpponentLocal" />
+          <div class="feature-icon">&#128241;</div>
+          <h2 class="feature-title">Local Device</h2>
+          <p class="feature-desc">Pass-and-play on one board with static frontend-only setup.</p>
+        </label>
+        <label class="feature-card year1-flow-card year1-member-opponent-card">
+          <input class="year1-inline-choice" type="radio" name="year1MemberOpponent" id="year1MemberOpponentFriend" />
+          <div class="feature-icon">&#128101;</div>
+          <h2 class="feature-title">Play with Friend</h2>
+          <p class="feature-desc">Invite by link or search a username, then stop at challenge lobby.</p>
+        </label>
+      </div>
+    </div>
+
+    <div id="year1MemberStepClock" class="options-step year1-flow-step">
+      <div class="step-header">
+        <span class="step-icon">2</span>
+        <h2 class="step-title">Pick your clock</h2>
+      </div>
+
+      <div class="tc-category">
+        <h4 class="tc-cat-label">&#9889; Bullet</h4>
+        <div class="feature-grid tc-grid">
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-1-0"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc1_0" /><div class="feature-title">1+0</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-1-1"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc1_1" /><div class="feature-title">1+1</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-2-1"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc2_1" /><div class="feature-title">2+1</div></label>
+        </div>
+      </div>
+
+      <div class="tc-category">
+        <h4 class="tc-cat-label">&#128293; Blitz</h4>
+        <div class="feature-grid tc-grid">
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-3-0"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc3_0" /><div class="feature-title">3+0</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-3-2"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc3_2" /><div class="feature-title">3+2</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-5-0"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc5_0" /><div class="feature-title">5+0</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-5-3"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc5_3" /><div class="feature-title">5+3</div></label>
+        </div>
+      </div>
+
+      <div class="tc-category">
+        <h4 class="tc-cat-label">&#128336; Rapid</h4>
+        <div class="feature-grid tc-grid">
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-10-0"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc10_0" /><div class="feature-title">10+0</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-10-5"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc10_5" /><div class="feature-title">10+5</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-15-10"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc15_10" /><div class="feature-title">15+10</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-25-10"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc25_10" /><div class="feature-title">25+10</div></label>
+        </div>
+      </div>
+
+      <div class="tc-category">
+        <h4 class="tc-cat-label">&#9203; Classical</h4>
+        <div class="feature-grid tc-grid">
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-60-0"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc60_0" /><div class="feature-title">60+0</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-90-30"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc90_30" /><div class="feature-title">90+30</div></label>
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-120-30"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTc120_30" /><div class="feature-title">120+30</div></label>
+        </div>
+      </div>
+
+      <div class="tc-category year1-local-only">
+        <div class="feature-grid tc-grid">
+          <label class="feature-card tc-card year1-flow-card year1-tc-card year1-tc-card-unlimited"><input class="year1-inline-choice" type="radio" name="year1GuestTc" id="year1GuestTcUnlimited" /><div class="feature-title">&#8734; Unlimited</div></label>
+        </div>
+      </div>
+    </div>
+
+    <div id="year1MemberStepFriend" class="options-step year1-flow-step year1-friend-only">
+      <div class="step-header">
+        <span class="step-icon">3</span>
+        <h2 class="step-title">Choose Friend Flow</h2>
+      </div>
+      <div class="feature-grid year1-friend-method-grid">
+        <label class="feature-card year1-flow-card year1-member-method-card">
+          <input class="year1-inline-choice" type="radio" name="year1FriendMethod" id="year1FriendMethodLink" />
+          <div class="feature-icon">&#128279;</div>
+          <h2 class="feature-title">Invite by Link</h2>
+          <p class="feature-desc">Generate private challenge link and stop at invite lobby.</p>
+        </label>
+        <label class="feature-card year1-flow-card year1-member-method-card">
+          <input class="year1-inline-choice" type="radio" name="year1FriendMethod" id="year1FriendMethodSearch" />
+          <div class="feature-icon">&#128269;</div>
+          <h2 class="feature-title">Find Username</h2>
+          <p class="feature-desc">Search username, then stop at friend challenge lobby.</p>
+        </label>
+      </div>
+      <div class="panel-box year1-utility-box year1-friend-search-box">
+        <div class="friend-search-row">
+          <input type="text" class="form-input" placeholder="Search username" />
+          <button class="btn btn-primary btn-sm" type="button">Search</button>
+        </div>
+        <p class="muted-text">Year 1 keeps frontend flow only. Search does not execute live challenge.</p>
+      </div>
+    </div>
+
+    <div id="year1MemberConfirmOnline" class="options-step year1-flow-step">
+      <div class="step-header">
+        <span class="step-icon">3</span>
+        <h2 class="step-title">Let's go!</h2>
+      </div>
+      <div class="confirm-card">
+        <div class="confirm-summary">
+          <div class="confirm-row"><span class="confirm-label">Opponent:</span><span class="confirm-value">Online Player</span></div>
+          <div class="confirm-row"><span class="confirm-label">Time Control:</span><span class="confirm-value">
+            <span class="year1-selected-tc year1-selected-tc-1-0">1+0</span>
+            <span class="year1-selected-tc year1-selected-tc-1-1">1+1</span>
+            <span class="year1-selected-tc year1-selected-tc-2-1">2+1</span>
+            <span class="year1-selected-tc year1-selected-tc-3-0">3+0</span>
+            <span class="year1-selected-tc year1-selected-tc-3-2">3+2</span>
+            <span class="year1-selected-tc year1-selected-tc-5-0">5+0</span>
+            <span class="year1-selected-tc year1-selected-tc-5-3">5+3</span>
+            <span class="year1-selected-tc year1-selected-tc-10-0">10+0</span>
+            <span class="year1-selected-tc year1-selected-tc-10-5">10+5</span>
+            <span class="year1-selected-tc year1-selected-tc-15-10">15+10</span>
+            <span class="year1-selected-tc year1-selected-tc-25-10">25+10</span>
+            <span class="year1-selected-tc year1-selected-tc-60-0">60+0</span>
+            <span class="year1-selected-tc year1-selected-tc-90-30">90+30</span>
+            <span class="year1-selected-tc year1-selected-tc-120-30">120+30</span>
+          </span></div>
+          <div class="confirm-row"><span class="confirm-label">Variant:</span><span class="confirm-value">King of the Hill</span></div>
+        </div>
+        <a class="btn btn-primary btn-lg btn-full" href="matchmaking.html">Start Game</a>
+        <a class="btn btn-ghost btn-full" href="play-options.html" style="margin-top:8px">Change Settings</a>
+      </div>
+    </div>
+
+    <div id="year1MemberConfirmLocal" class="options-step year1-flow-step">
+      <div class="step-header">
+        <span class="step-icon">3</span>
+        <h2 class="step-title">Let's go!</h2>
+      </div>
+      <div class="confirm-card">
+        <div class="confirm-summary">
+          <div class="confirm-row"><span class="confirm-label">Opponent:</span><span class="confirm-value">Local Device</span></div>
+          <div class="confirm-row"><span class="confirm-label">Time Control:</span><span class="confirm-value">
+            <span class="year1-selected-tc year1-selected-tc-1-0">1+0</span>
+            <span class="year1-selected-tc year1-selected-tc-1-1">1+1</span>
+            <span class="year1-selected-tc year1-selected-tc-2-1">2+1</span>
+            <span class="year1-selected-tc year1-selected-tc-3-0">3+0</span>
+            <span class="year1-selected-tc year1-selected-tc-3-2">3+2</span>
+            <span class="year1-selected-tc year1-selected-tc-5-0">5+0</span>
+            <span class="year1-selected-tc year1-selected-tc-5-3">5+3</span>
+            <span class="year1-selected-tc year1-selected-tc-10-0">10+0</span>
+            <span class="year1-selected-tc year1-selected-tc-10-5">10+5</span>
+            <span class="year1-selected-tc year1-selected-tc-15-10">15+10</span>
+            <span class="year1-selected-tc year1-selected-tc-25-10">25+10</span>
+            <span class="year1-selected-tc year1-selected-tc-60-0">60+0</span>
+            <span class="year1-selected-tc year1-selected-tc-90-30">90+30</span>
+            <span class="year1-selected-tc year1-selected-tc-120-30">120+30</span>
+            <span class="year1-selected-tc year1-selected-tc-unlimited">Unlimited</span>
+          </span></div>
+          <div class="confirm-row"><span class="confirm-label">Variant:</span><span class="confirm-value">King of the Hill</span></div>
+        </div>
+        <a class="btn btn-primary btn-lg btn-full" href="local.html">Start Game</a>
+        <a class="btn btn-ghost btn-full" href="play-options.html" style="margin-top:8px">Change Settings</a>
+      </div>
+    </div>
+
+    <div id="year1MemberConfirmFriend" class="options-step year1-flow-step">
+      <div class="step-header">
+        <span class="step-icon">4</span>
+        <h2 class="step-title">Let's go!</h2>
+      </div>
+      <div class="confirm-card">
+        <div class="confirm-summary">
+          <div class="confirm-row"><span class="confirm-label">Opponent:</span><span class="confirm-value">Play with Friend</span></div>
+          <div class="confirm-row"><span class="confirm-label">Time Control:</span><span class="confirm-value">
+            <span class="year1-selected-tc year1-selected-tc-1-0">1+0</span>
+            <span class="year1-selected-tc year1-selected-tc-1-1">1+1</span>
+            <span class="year1-selected-tc year1-selected-tc-2-1">2+1</span>
+            <span class="year1-selected-tc year1-selected-tc-3-0">3+0</span>
+            <span class="year1-selected-tc year1-selected-tc-3-2">3+2</span>
+            <span class="year1-selected-tc year1-selected-tc-5-0">5+0</span>
+            <span class="year1-selected-tc year1-selected-tc-5-3">5+3</span>
+            <span class="year1-selected-tc year1-selected-tc-10-0">10+0</span>
+            <span class="year1-selected-tc year1-selected-tc-10-5">10+5</span>
+            <span class="year1-selected-tc year1-selected-tc-15-10">15+10</span>
+            <span class="year1-selected-tc year1-selected-tc-25-10">25+10</span>
+            <span class="year1-selected-tc year1-selected-tc-60-0">60+0</span>
+            <span class="year1-selected-tc year1-selected-tc-90-30">90+30</span>
+            <span class="year1-selected-tc year1-selected-tc-120-30">120+30</span>
+          </span></div>
+          <div class="confirm-row"><span class="confirm-label">Challenge:</span><span class="confirm-value"><span class="year1-friend-method-link-value">Invite by Link</span><span class="year1-friend-method-search-value">Find Username</span></span></div>
+          <div class="confirm-row"><span class="confirm-label">Variant:</span><span class="confirm-value">King of the Hill</span></div>
+        </div>
+        <button class="btn btn-primary btn-lg btn-full" type="button">Start Game</button>
+        <a class="btn btn-ghost btn-full" href="play-options.html" style="margin-top:8px">Change Settings</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner year1-footer-inner">
+    <p>&copy; 2026 ChessHub. All rights reserved.</p>
+    <a href="about-member.html" class="footer-link">About Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="contact-member.html" class="footer-link">Contact Us</a>
+    <span style="color:var(--border);">|</span>
+    <a href="privacy-member.html" class="footer-link">Privacy Policy</a>
+    <span style="color:var(--border);">|</span>
+    <a href="terms-member.html" class="footer-link">Terms of Service</a>
+  </div>
+<div id="year1MessagesQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Messages</h3>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell">
+        <strong>You will receive messages here.</strong>
+        <div class="muted-text" style="margin-top:8px;">No conversations yet.</div>
+        <button class="btn btn-primary btn-sm" type="button" style="margin-top:12px;">Start Conversation</button>
+      </div>
+    </div>
+  </div>
+</div><div id="year1NotificationsQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal notification-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Notifications</h3>
+      <button class="btn btn-ghost btn-sm" type="button">Mark all read</button>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell" style="align-items:flex-start;text-align:left;">
+        <strong>You're all caught up!</strong>
+        <div class="muted-text" style="margin-top:8px;">Notifications about friends, games, and social activity appear here.</div>
+      </div>
+    </div>
+  </div>
+</div></footer>
+</div>
+</body>
+</html>
+
+

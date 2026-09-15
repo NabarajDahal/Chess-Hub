@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournaments - ChessHub</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/tournaments.css">
+  <link rel="stylesheet" href="css/year1.css">
+</head>
+<body class="year1-tournaments-page">
+<input class="year1-drawer-toggle" type="checkbox" id="member-drawer-tournaments">
+<input class="year1-settings-tab" type="radio" name="tournament-tab" id="tYear1TabBrowse" checked>
+<input class="year1-settings-tab" type="radio" name="tournament-tab" id="tYear1TabOngoing">
+<input class="year1-settings-tab" type="radio" name="tournament-tab" id="tYear1TabMy">
+<input class="year1-settings-tab" type="radio" name="tournament-tab" id="tYear1TabCreate">
+<input class="year1-settings-tab" type="radio" name="tournament-type" id="tYear1TypeSwiss" checked>
+<input class="year1-settings-tab" type="radio" name="tournament-type" id="tYear1TypeArena">
+<input class="year1-settings-tab" type="radio" name="tournament-type" id="tYear1TypeKnockout">
+<div class="year1-drawer-shell">
+<nav class="navbar">
+  <label class="year1-drawer-trigger" for="member-drawer-tournaments" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+  <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+  <div class="navbar-links"></div>
+  <div class="navbar-user">
+    <span class="user-name">your_username</span>
+    <a class="btn btn-ghost btn-sm" href="index.html">Log Out</a>
+  </div>
+</nav>
+<label class="year1-overlay" for="member-drawer-tournaments"></label>
+<aside class="year1-drawer">
+  <div class="year1-drawer-head">
+    <div>
+      <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+      <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+    </div>
+    <label class="year1-drawer-close" for="member-drawer-tournaments">&#10005;</label>
+  </div>
+  <div class="year1-drawer-account">
+    <div class="year1-drawer-account-avatar">&#128100;</div>
+    <div class="year1-drawer-account-copy"><strong>your_username</strong><span>Member</span></div>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="home.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+    <a class="year1-drawer-link" href="play-options.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+    <a class="year1-drawer-link" href="puzzles.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+    <a class="year1-drawer-link" href="analysis.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+    <a class="year1-drawer-link" href="variants.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+    <a class="year1-drawer-link active" href="tournaments.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="#year1MessagesQuick"><span class="year1-drawer-icon">&#9993;</span><span>Messages</span></a>
+    <a class="year1-drawer-link" href="#year1NotificationsQuick"><span class="year1-drawer-icon">&#128276;</span><span>Notifications</span></a>
+    <a class="year1-drawer-link" href="tournaments.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+  </div>
+  <div class="year1-drawer-section year1-drawer-group">
+    <a class="year1-drawer-link" href="about-member.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+    <a class="year1-drawer-link" href="contact-member.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+    <a class="year1-drawer-link" href="settings.html"><span class="year1-drawer-icon">&#9881;</span><span>Settings</span></a>
+  </div>
+  <div class="year1-drawer-footer">
+    <div class="year1-search-shell">
+      <div class="year1-search-label">Search Players</div>
+      <div class="year1-search-row">
+        <input type="text" class="year1-search-input" placeholder="Search username">
+        <button type="button" class="year1-search-btn">Go</button>
+      </div>
+    </div>
+    <a class="year1-drawer-link" href="profile.html"><span class="year1-drawer-icon">&#128100;</span><span>Profile</span></a>
+    <a class="year1-drawer-link" href="index.html"><span class="year1-drawer-icon">&#10162;</span><span>Log Out</span></a>
+  </div>
+</aside>
+
+<main class="home-main tournament-page">
+  <div class="hero">
+    <div class="hero-icon">&#127941;</div>
+    <h1 class="hero-title">Tournaments</h1>
+    <p class="hero-subtitle">Create, join, and follow chess tournaments.</p>
+  </div>
+  <div class="panel-box hidden" id="tournamentNotice" style="margin-bottom:16px;"></div>
+
+  <div class="tab-switcher" style="margin-bottom:20px">
+    <label class="tab-btn" for="tYear1TabBrowse">Browse</label>
+    <label class="tab-btn" for="tYear1TabOngoing">Ongoing</label>
+    <label class="tab-btn" for="tYear1TabMy">My Tournaments</label>
+    <label class="tab-btn" for="tYear1TabCreate">Create</label>
+  </div>
+
+  <div id="tournamentBrowse" class="tournament-tab-content year1-tournament-pane">
+    <div class="panel-box" style="margin-bottom:16px">
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <label class="panel-label" style="margin:0">Filter:</label>
+        <select class="form-input" style="width:auto;min-width:120px">
+          <option>All</option>
+          <option>Upcoming</option>
+          <option>Ongoing</option>
+          <option>Completed</option>
+        </select>
+        <select class="form-input" style="width:auto;min-width:120px">
+          <option>All Variants</option>
+          <option>Standard</option>
+          <option>Chess960</option>
+          <option>King of the Hill</option>
+          <option>3-Check</option>
+        </select>
+      </div>
+    </div>
+    <p class="muted-text" style="text-align:center;padding:20px">No tournaments available right now.</p>
+  </div>
+
+  <div id="tournamentOngoing" class="tournament-tab-content year1-tournament-pane hidden">
+    <p class="muted-text" style="text-align:center;padding:20px">No tournament going on right now.</p>
+  </div>
+
+  <div id="tournamentMy" class="tournament-tab-content year1-tournament-pane hidden">
+    <p class="muted-text" style="text-align:center;padding:20px">You haven't joined any tournament.</p>
+  </div>
+
+  <div id="tournamentCreate" class="tournament-tab-content year1-tournament-pane hidden">
+    <div class="panel-box">
+      <label class="panel-label">Create Tournament</label>
+      <div class="form-group"><label class="form-label">Name</label><input type="text" class="form-input" placeholder="My Tournament" value="Weekly Blitz"></div>
+      <div class="form-group">
+        <label class="form-label">Type</label>
+        <div class="btn-group grid4 year1-tournament-type-row" style="display:flex;gap:4px">
+          <label class="btn btn-sm year1-tournament-type-btn"><input class="year1-inline-radio" type="radio" name="tournament-type-inline" checked>Swiss</label>
+          <label class="btn btn-sm year1-tournament-type-btn"><input class="year1-inline-radio" type="radio" name="tournament-type-inline">Arena</label>
+          <label class="btn btn-sm year1-tournament-type-btn"><input class="year1-inline-radio" type="radio" name="tournament-type-inline">Knockout</label>
+        </div>
+      </div>
+      <div class="form-group"><label class="form-label">Time Control</label><select class="form-input"><option>1+0 (Bullet)</option><option>3+0 (Blitz)</option><option>3+2 (Blitz)</option><option selected>5+0 (Blitz)</option><option>5+3 (Blitz)</option><option>10+0 (Rapid)</option><option>15+10 (Rapid)</option></select></div>
+      <div class="form-group"><label class="form-label">Variant</label><select class="form-input"><option>Standard</option><option>Chess960</option><option>King of the Hill</option><option>3-Check</option></select></div>
+      <div style="display:flex;gap:8px"><div class="form-group" style="flex:1"><label class="form-label">Max Players</label><input type="number" class="form-input" value="16"></div><div class="form-group" style="flex:1"><label class="form-label">Rounds</label><input type="number" class="form-input" value="5"></div></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <div class="form-group" style="flex:1;min-width:200px">
+          <label class="form-label">Start</label>
+          <select class="form-input">
+            <option selected>Start Now</option>
+            <option>Start in 15 min</option>
+            <option>Start in 1 hour</option>
+            <option>Scheduled (Custom Time)</option>
+          </select>
+        </div>
+        <div class="form-group" style="flex:1;min-width:180px">
+          <label class="form-label">Tournament Duration</label>
+          <select class="form-input">
+            <option selected>2 hours</option>
+            <option>6 hours</option>
+            <option>12 hours</option>
+            <option>24 hours</option>
+          </select>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-primary" type="button" style="flex:1 1 220px;">Create Tournament</button>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="site-footer"><div class="footer-inner year1-footer-inner"><p>&copy; 2026 ChessHub. All rights reserved.</p><a href="privacy-member.html" class="footer-link">Privacy Policy</a><span style="color:var(--border);">|</span><a href="terms-member.html" class="footer-link">Terms of Service</a><span style="color:var(--border);">|</span><a href="about-member.html" class="footer-link">About Us</a><span style="color:var(--border);">|</span><a href="contact-member.html" class="footer-link">Contact Us</a></div></footer>
+<div id="year1MessagesQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Messages</h3>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell">
+        <strong>You will receive messages here.</strong>
+        <div class="muted-text" style="margin-top:8px;">No conversations yet.</div>
+        <button class="btn btn-primary btn-sm" type="button" style="margin-top:12px;">Start Conversation</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="year1NotificationsQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal notification-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Notifications</h3>
+      <button class="btn btn-ghost btn-sm" type="button">Mark all read</button>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell" style="align-items:flex-start;text-align:left;">
+        <strong>You're all caught up!</strong>
+        <div class="muted-text" style="margin-top:8px;">Notifications about friends, games, and social activity appear here.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>

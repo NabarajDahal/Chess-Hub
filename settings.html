@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings - ChessHub</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/settings.css" />
+  <link rel="stylesheet" href="css/year1.css" />
+</head>
+<body class="year1-settings-page">
+<input class="year1-settings-tab" type="radio" name="settings-tab" id="settingsTabBoard" checked>
+<input class="year1-settings-tab" type="radio" name="settings-tab" id="settingsTabGameplay">
+<input class="year1-settings-tab" type="radio" name="settings-tab" id="settingsTabProfile">
+<input class="year1-settings-tab" type="radio" name="settings-tab" id="settingsTabSocial">
+<input class="year1-settings-tab" type="radio" name="settings-tab" id="settingsTabNotifications">
+<input class="year1-settings-tab" type="radio" name="settings-tab" id="settingsTabAccount">
+
+<input class="year1-settings-subtab" type="radio" name="settings-board-subtab" id="settingsBoardSubBoards" checked>
+<input class="year1-settings-subtab" type="radio" name="settings-board-subtab" id="settingsBoardSubPieces">
+
+<div class="year1-drawer-shell year1-settings-shell">
+  <input class="year1-drawer-toggle" type="checkbox" id="member-drawer-settings">
+  <nav class="navbar">
+    <label class="year1-drawer-trigger" for="member-drawer-settings" aria-label="Open menu"><span class="year1-drawer-lines"></span></label>
+    <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+    <div class="navbar-links"></div>
+    <div class="navbar-user">
+      <span class="user-name">your_username</span>
+      <a class="btn btn-ghost btn-sm" href="index.html">Log Out</a>
+    </div>
+  </nav>
+  <label class="year1-overlay" for="member-drawer-settings"></label>
+  <aside class="year1-drawer">
+    <div class="year1-drawer-head">
+      <div>
+        <a href="home.html" class="navbar-brand"><span class="logo-text">Chess<span class="logo-hub">Hub</span></span></a>
+        <p class="year1-drawer-tagline">Play, train, and improve from one place.</p>
+      </div>
+      <label class="year1-drawer-close" for="member-drawer-settings">&#10005;</label>
+    </div>
+    <div class="year1-drawer-account">
+      <div class="year1-drawer-account-avatar">&#128100;</div>
+      <div class="year1-drawer-account-copy"><strong>your_username</strong><span>Member</span></div>
+    </div>
+    <div class="year1-drawer-section year1-drawer-group">
+      <a class="year1-drawer-link" href="home.html"><span class="year1-drawer-icon">&#8962;</span><span>Home</span></a>
+      <a class="year1-drawer-link" href="play-options.html"><span class="year1-drawer-icon">&#9817;</span><span>Play</span></a>
+      <a class="year1-drawer-link" href="puzzles.html"><span class="year1-drawer-icon">&#129513;</span><span>Puzzles</span></a>
+      <a class="year1-drawer-link" href="analysis.html"><span class="year1-drawer-icon">&#128202;</span><span>Analysis</span></a>
+      <a class="year1-drawer-link" href="variants.html"><span class="year1-drawer-icon">&#9822;</span><span>Variants</span></a>
+    </div>
+    <div class="year1-drawer-section year1-drawer-group">
+      <a class="year1-drawer-link" href="#year1MessagesQuick"><span class="year1-drawer-icon">&#9993;</span><span>Messages</span></a>
+      <a class="year1-drawer-link" href="#year1NotificationsQuick"><span class="year1-drawer-icon">&#128276;</span><span>Notifications</span></a>
+      <a class="year1-drawer-link" href="tournaments.html"><span class="year1-drawer-icon">&#127941;</span><span>Tournaments</span></a>
+    </div>
+    <div class="year1-drawer-section year1-drawer-group">
+      <a class="year1-drawer-link" href="about-member.html"><span class="year1-drawer-icon">&#8505;</span><span>About Us</span></a>
+      <a class="year1-drawer-link" href="contact-member.html"><span class="year1-drawer-icon">@</span><span>Contact Us</span></a>
+      <a class="year1-drawer-link active" href="settings.html"><span class="year1-drawer-icon">&#9881;</span><span>Settings</span></a>
+    </div>
+    <div class="year1-drawer-footer">
+      <div class="year1-search-shell">
+        <div class="year1-search-label">Search Players</div>
+        <div class="year1-search-row">
+          <input type="text" class="year1-search-input" placeholder="Search username">
+          <button type="button" class="year1-search-btn">Go</button>
+        </div>
+      </div>
+      <a class="year1-drawer-link" href="profile.html"><span class="year1-drawer-icon">&#128100;</span><span>Profile</span></a>
+      <a class="year1-drawer-link" href="index.html"><span class="year1-drawer-icon">&#10162;</span><span>Log Out</span></a>
+    </div>
+  </aside>
+
+  <main class="settings-page">
+    <div class="settings-header">
+      <h1>&#9881; Settings</h1>
+      <p class="settings-subtitle">Customize your <span class="logo-text">Chess<span class="logo-hub">Hub</span></span> experience</p>
+    </div>
+
+    <div class="settings-shell">
+      <aside class="settings-sidebar" aria-label="Settings sections">
+        <div class="settings-sidebar-card">
+          <div class="settings-search-wrap">
+            <input type="search" class="form-input settings-search-input" placeholder="Search settings" autocomplete="off" aria-label="Search settings">
+          </div>
+          <label class="settings-nav-btn year1-settings-nav-btn" for="settingsTabBoard">&#127912; Board &amp; Pieces</label>
+          <label class="settings-nav-btn year1-settings-nav-btn" for="settingsTabGameplay">&#9823; Gameplay</label>
+          <label class="settings-nav-btn year1-settings-nav-btn" for="settingsTabProfile">&#128100; Profile</label>
+          <label class="settings-nav-btn year1-settings-nav-btn" for="settingsTabSocial">&#128101; Social</label>
+          <label class="settings-nav-btn year1-settings-nav-btn" for="settingsTabNotifications">&#128276; Notifications</label>
+          <label class="settings-nav-btn year1-settings-nav-btn" for="settingsTabAccount">&#128274; Account</label>
+        </div>
+        <div class="settings-sidebar-actions">
+          <div class="settings-actions settings-actions--sticky-box">
+            <a class="btn btn-primary btn-lg" href="settings.html">&#128190; Save Changes</a>
+            <a class="btn btn-ghost" href="settings.html">Reset to Defaults</a>
+          </div>
+        </div>
+      </aside>
+
+      <div class="settings-content">
+        <section class="settings-pane year1-pane year1-pane-board">
+          <div class="settings-section">
+            <h2 class="settings-section-title">&#127912; Board &amp; Pieces</h2>
+            <p class="setting-desc settings-section-copy">Customize the look and feel of your chess set.</p>
+
+            <div class="visual-customizer">
+              <div class="visual-customizer-controls">
+                <div class="visual-customizer-tabs" role="tablist" aria-label="Board and pieces categories">
+                  <label class="visual-tab-btn year1-settings-subtab-btn" for="settingsBoardSubBoards">Boards</label>
+                  <label class="visual-tab-btn year1-settings-subtab-btn" for="settingsBoardSubPieces">Pieces</label>
+                </div>
+
+                <div class="visual-tab-panel year1-board-panel">
+                  <div class="settings-preview-grid settings-slider-grid board-theme-grid">
+                    <label class="settings-preview-card" for="settingsBoardWood"><input class="year1-board-choice" type="radio" name="year1-board-choice" id="settingsBoardWood" checked><div class="board-preview-shell board-preview-shell--img"><img src="images/settings-boards/wood.png" alt="Wood board preview"></div><strong>Wood</strong></label>
+                    <label class="settings-preview-card" for="settingsBoardGlass"><input class="year1-board-choice" type="radio" name="year1-board-choice" id="settingsBoardGlass"><div class="board-preview-shell board-preview-shell--img"><img src="images/settings-boards/glass.png" alt="Glass board preview"></div><strong>Glass</strong></label>
+                    <label class="settings-preview-card" for="settingsBoardStone"><input class="year1-board-choice" type="radio" name="year1-board-choice" id="settingsBoardStone"><div class="board-preview-shell board-preview-shell--img"><img src="images/settings-boards/stone.png" alt="Stone board preview"></div><strong>Stone</strong></label>
+                    <label class="settings-preview-card" for="settingsBoardNewspaper"><input class="year1-board-choice" type="radio" name="year1-board-choice" id="settingsBoardNewspaper"><div class="board-preview-shell board-preview-shell--img"><img src="images/settings-boards/newspaper.png" alt="Newspaper board preview"></div><strong>Newspaper</strong></label>
+                    <label class="settings-preview-card" for="settingsBoardSkySea"><input class="year1-board-choice" type="radio" name="year1-board-choice" id="settingsBoardSkySea"><div class="board-preview-shell board-preview-shell--img"><img src="images/settings-boards/skysea.png" alt="Sky and Sea board preview"></div><strong>Sky &amp; Sea</strong></label>
+                  </div>
+                </div>
+
+                <div class="visual-tab-panel year1-pieces-panel">
+                  <div class="settings-preview-grid settings-slider-grid piece-preview-grid">
+                    <label class="settings-preview-card" for="settingsPieceClassic"><input class="year1-piece-choice" type="radio" name="year1-piece-choice" id="settingsPieceClassic" checked><div class="piece-preview-shell piece-preview-shell--single"><span class="piece-preview-cell piece-preview-cell--single"><img src="assets/pieces/cburnett/wN.svg" alt="Classic knight"></span></div><strong>Classic</strong></label>
+                    <label class="settings-preview-card" for="settingsPieceMerida"><input class="year1-piece-choice" type="radio" name="year1-piece-choice" id="settingsPieceMerida"><div class="piece-preview-shell piece-preview-shell--single"><span class="piece-preview-cell piece-preview-cell--single"><img src="assets/pieces/merida/wN.svg" alt="Merida knight"></span></div><strong>Merida</strong></label>
+                    <label class="settings-preview-card" for="settingsPieceAlpha"><input class="year1-piece-choice" type="radio" name="year1-piece-choice" id="settingsPieceAlpha"><div class="piece-preview-shell piece-preview-shell--single"><span class="piece-preview-cell piece-preview-cell--single"><img src="assets/pieces/alpha/wN.svg" alt="Alpha knight"></span></div><strong>Alpha</strong></label>
+                    <label class="settings-preview-card" for="settingsPieceCalifornia"><input class="year1-piece-choice" type="radio" name="year1-piece-choice" id="settingsPieceCalifornia"><div class="piece-preview-shell piece-preview-shell--single"><span class="piece-preview-cell piece-preview-cell--single"><img src="assets/pieces/california/wN.svg" alt="California knight"></span></div><strong>California</strong></label>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Show Coordinates</label>
+                <p class="setting-desc">Display rank and file labels on the board</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingCoords" class="toggle-checkbox" checked>
+                  <label for="year1SettingCoords" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Sound Effects</label>
+                <p class="setting-desc">Play sounds on moves, captures, and game events</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingSound" class="toggle-checkbox" checked>
+                  <label for="year1SettingSound" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Sound Volume</label>
+                <p class="setting-desc">Adjust the volume of sound effects</p>
+              </div>
+              <div class="setting-control">
+                <input type="range" min="0" max="100" value="80" class="setting-range">
+                
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings-pane year1-pane year1-pane-gameplay">
+          <div class="settings-section">
+            <h2 class="settings-section-title">&#9823; Gameplay</h2>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Auto-Promote to Queen</label>
+                <p class="setting-desc">Automatically promote pawns to queen without asking</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingAutoQueen" class="toggle-checkbox" checked>
+                  <label for="year1SettingAutoQueen" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Move Input Method</label>
+                <p class="setting-desc">Choose whether moves are made by click, drag, or both.</p>
+              </div>
+            </div>
+            <div class="settings-choice-row">
+              <button type="button" class="settings-choice-btn">Click Only</button>
+              <button type="button" class="settings-choice-btn active">Drag Only</button>
+              <button type="button" class="settings-choice-btn">Click and Drag</button>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Piece Animation Speed</label>
+                <p class="setting-desc">Control how fast pieces move across the board.</p>
+              </div>
+            </div>
+            <div class="settings-choice-row">
+              <button type="button" class="settings-choice-btn">Slow</button>
+              <button type="button" class="settings-choice-btn active">Medium</button>
+              <button type="button" class="settings-choice-btn">Fast</button>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Show Legal Moves</label>
+                <p class="setting-desc">Highlight legal move destinations when selecting a piece</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingLegalMoves" class="toggle-checkbox" checked>
+                  <label for="year1SettingLegalMoves" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Always Confirm Resign / Draw</label>
+                <p class="setting-desc">Ask for confirmation before resigning or offering a draw.</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingConfirmDraw" class="toggle-checkbox" checked>
+                  <label for="year1SettingConfirmDraw" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings-pane year1-pane year1-pane-profile">
+          <div class="settings-section">
+            <h2 class="settings-section-title">&#128100; Profile</h2>
+            <p class="setting-desc settings-section-copy">Edit the public profile details other players can see.</p>
+
+            <div class="settings-profile-summary">
+              <div class="settings-profile-summary-item">
+                <span class="settings-profile-summary-label">Username</span>
+                <strong>your_username</strong>
+              </div>
+              <div class="settings-profile-summary-item">
+                <span class="settings-profile-summary-label">Join Date</span>
+                <strong>Apr 21, 2026</strong>
+              </div>
+              <div class="settings-profile-summary-item">
+                <span class="settings-profile-summary-label">Email</span>
+                <strong>you@example.com</strong>
+              </div>
+            </div>
+
+            <div class="settings-inline-actions" style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-ghost" href="profile.html">View Profile</a>
+              <a class="btn btn-ghost" href="profile.html">Manage Photo</a>
+            </div>
+
+            <div class="profile-edit-grid settings-profile-grid">
+              <div class="form-group">
+                <label class="form-label" for="year1SettingsUsernameInput">Username</label>
+                <input type="text" id="year1SettingsUsernameInput" class="form-input" maxlength="50" value="your_username" autocomplete="off">
+                <p class="setting-desc" style="margin-top:8px;">This is your public identity. Only letters and numbers are allowed.</p>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="year1SettingsFirstNameInput">First Name</label>
+                <input type="text" id="year1SettingsFirstNameInput" class="form-input" maxlength="40" placeholder="First name" autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="year1SettingsLastNameInput">Last Name</label>
+                <input type="text" id="year1SettingsLastNameInput" class="form-input" maxlength="40" placeholder="Last name" autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="year1SettingsLocationInput">Location</label>
+                <input type="text" id="year1SettingsLocationInput" class="form-input" maxlength="80" placeholder="Kathmandu, Bagmati">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="year1SettingsCountryInput">Country</label>
+                <input type="text" id="year1SettingsCountryInput" class="form-input" placeholder="Search country" autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="year1SettingsLanguageSelect">Language</label>
+                <select id="year1SettingsLanguageSelect" class="form-input">
+                  <option>English</option>
+                  <option>Nepali</option>
+                  <option>Hindi</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="year1SettingsBioInput">About Me</label>
+                <textarea id="year1SettingsBioInput" class="form-input" style="min-height:120px;resize:vertical" placeholder="Share a short public note if you want to."></textarea>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings-pane year1-pane year1-pane-social">
+          <div class="settings-section">
+            <h2 class="settings-section-title">&#128101; Social</h2>
+            <p class="setting-desc settings-section-copy">Control how other players can find, contact, and challenge you.</p>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Show Online Status</label>
+                <p class="setting-desc">Let other players see when you are online.</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingShowOnline" class="toggle-checkbox" checked>
+                  <label for="year1SettingShowOnline" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Allow Direct Messages</label>
+                <p class="setting-desc">Choose who is allowed to message you.</p>
+              </div>
+            </div>
+            <div class="settings-choice-row">
+              <button type="button" class="settings-choice-btn">Nobody</button>
+              <button type="button" class="settings-choice-btn">Friends Only</button>
+              <button type="button" class="settings-choice-btn active">Everyone</button>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Allow Challenges</label>
+                <p class="setting-desc">Choose who can send you direct challenges.</p>
+              </div>
+            </div>
+            <div class="settings-choice-row">
+              <button type="button" class="settings-choice-btn">Nobody</button>
+              <button type="button" class="settings-choice-btn">Friends Only</button>
+              <button type="button" class="settings-choice-btn active">Everyone</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings-pane year1-pane year1-pane-notifications">
+          <div class="settings-section">
+            <h2 class="settings-section-title">&#128276; Notifications</h2>
+            <p class="setting-desc settings-section-copy">Choose how ChessHub should notify you across play, social, and tournaments.</p>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Game Start Alerts</label>
+                <p class="setting-desc">Show alerts when your matchmaking or friend game starts.</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingNotifyGameStart" class="toggle-checkbox" checked>
+                  <label for="year1SettingNotifyGameStart" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Messages</label>
+                <p class="setting-desc">Show notifications when another player sends you a message.</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingNotifyMessages" class="toggle-checkbox" checked>
+                  <label for="year1SettingNotifyMessages" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <label class="setting-label">Tournament Reminders</label>
+                <p class="setting-desc">Notify you before tournaments you joined are about to begin.</p>
+              </div>
+              <div class="setting-control">
+                <div class="toggle-switch-wrap">
+                  <input type="checkbox" id="year1SettingNotifyTournaments" class="toggle-checkbox">
+                  <label for="year1SettingNotifyTournaments" class="toggle-label"></label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings-pane year1-pane year1-pane-account">
+          <div class="settings-section">
+            <h2 class="settings-section-title">&#128274; Account Security</h2>
+            <div class="form-group">
+              <label class="form-label" for="year1CurrentPassword">Current Password</label>
+              <div class="password-input-wrap">
+                <input type="password" id="year1CurrentPassword" class="form-input" placeholder="Enter current password" autocomplete="off">
+                <label class="password-toggle-btn" aria-label="Show or hide current password"><input type="checkbox" class="password-toggle-check"><span class="password-toggle-icon" aria-hidden="true">&#128065;</span></label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="year1NewPassword">New Password</label>
+              <div class="password-input-wrap">
+                <input type="password" id="year1NewPassword" class="form-input" placeholder="At least 8 characters" autocomplete="off">
+                <label class="password-toggle-btn" aria-label="Show or hide new password"><input type="checkbox" class="password-toggle-check"><span class="password-toggle-icon" aria-hidden="true">&#128065;</span></label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="year1ConfirmPassword">Confirm New Password</label>
+              <div class="password-input-wrap">
+                <input type="password" id="year1ConfirmPassword" class="form-input" placeholder="Repeat the new password" autocomplete="off">
+                <label class="password-toggle-btn" aria-label="Show or hide confirm password"><input type="checkbox" class="password-toggle-check"><span class="password-toggle-icon" aria-hidden="true">&#128065;</span></label>
+              </div>
+            </div>
+            <div class="settings-inline-actions" style="display:grid;gap:10px;max-width:320px;">
+              <a class="btn btn-primary" href="settings.html">Update Password</a>
+            </div>
+            <div class="settings-save-msg" style="margin-top:10px;">&nbsp;</div>
+
+            <hr style="margin:20px 0;border-color:var(--border);">
+            <h3 style="margin:0 0 10px;font-size:1rem;">Change Email</h3>
+            <p class="setting-desc" style="margin-bottom:10px;">Enter your current password and your new email, then confirm the change from the verification popup.</p>
+            <div class="form-group">
+              <label class="form-label" for="year1EmailChangePassword">Current Password</label>
+              <div class="password-input-wrap">
+                <input type="password" id="year1EmailChangePassword" class="form-input" placeholder="Enter current password" autocomplete="off">
+                <label class="password-toggle-btn" aria-label="Show or hide email-change password"><input type="checkbox" class="password-toggle-check"><span class="password-toggle-icon" aria-hidden="true">&#128065;</span></label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="year1EmailAddress">New Email</label>
+              <input type="email" id="year1EmailAddress" class="form-input" value="you@example.com" autocomplete="off">
+            </div>
+            <div class="settings-inline-actions" style="display:grid;gap:10px;max-width:320px;">
+              <a class="btn btn-primary" href="settings.html">Send Verification Codes</a>
+            </div>
+
+            <hr style="margin:20px 0;border-color:var(--border);">
+            <h3 style="margin:0 0 10px;font-size:1rem;">Account Deletion</h3>
+            <p class="setting-desc" style="margin-bottom:10px;">Deletion is scheduled for 15 days first. You can recover by logging in before the deadline.</p>
+            <p class="setting-desc" style="margin-bottom:12px;color:var(--danger);">Permanent deletion keeps this identity blocked forever. You will not be able to create a new account again with the same email identity.</p>
+            <div class="settings-inline-actions" style="display:grid;gap:10px;max-width:320px;">
+              <a class="btn btn-danger" href="settings.html">Delete Account</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+<div id="year1MessagesQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Messages</h3>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell">
+        <strong>You will receive messages here.</strong>
+        <div class="muted-text" style="margin-top:8px;">No conversations yet.</div>
+        <button class="btn btn-primary btn-sm" type="button" style="margin-top:12px;">Start Conversation</button>
+      </div>
+    </div>
+  </div>
+</div><div id="year1NotificationsQuick" class="year1-page-quick-modal message-quick-overlay">
+  <div class="modal-box message-quick-modal notification-quick-modal">
+    <div class="message-quick-header">
+      <h3 class="modal-title" style="margin:0;">Notifications</h3>
+      <button class="btn btn-ghost btn-sm" type="button">Mark all read</button>
+      <a class="btn btn-ghost btn-sm" href="#">&#10005;</a>
+    </div>
+    <div class="message-quick-list">
+      <div class="profile-empty message-empty-shell" style="align-items:flex-start;text-align:left;">
+        <strong>You're all caught up!</strong>
+        <div class="muted-text" style="margin-top:8px;">Notifications about friends, games, and social activity appear here.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>
+
+
